@@ -92,3 +92,11 @@ Let's learn, practise, and grow together! 🚀
 GitHub: @annie288
 
 LeetCode: Practice Problems
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2235-add-two-integers](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/2235-add-two-integers/) | Easy |
+<!---LeetCode Topics End-->
