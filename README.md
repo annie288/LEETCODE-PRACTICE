@@ -103,9 +103,14 @@ LeetCode: Practice Problems
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1929-concatenation-of-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1929-concatenation-of-array/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
 <!---LeetCode Topics End-->
