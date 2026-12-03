@@ -98,11 +98,13 @@ LeetCode: Practice Problems
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2235-add-two-integers](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/2469-convert-the-temperature/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1929-concatenation-of-array/) | Easy |
 ## Simulation
@@ -113,4 +115,12 @@ LeetCode: Practice Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
 <!---LeetCode Topics End-->
