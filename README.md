@@ -98,6 +98,7 @@ LeetCode: Practice Problems
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2235-add-two-integers](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/2469-convert-the-temperature/) | Easy |
@@ -112,6 +113,7 @@ LeetCode: Practice Problems
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
 | [1929-concatenation-of-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1929-concatenation-of-array/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -138,4 +140,8 @@ LeetCode: Practice Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
