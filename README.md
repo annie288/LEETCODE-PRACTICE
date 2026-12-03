@@ -104,6 +104,7 @@ LeetCode: Practice Problems
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1929-concatenation-of-array/) | Easy |
@@ -123,4 +124,8 @@ LeetCode: Practice Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1512-number-of-good-pairs](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
