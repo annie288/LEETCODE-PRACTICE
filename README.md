@@ -100,4 +100,12 @@ LeetCode: Practice Problems
 | ------- | ------- |
 | [2235-add-two-integers](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/2469-convert-the-temperature/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1929-concatenation-of-array/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1929-concatenation-of-array/) | Easy |
 <!---LeetCode Topics End-->
