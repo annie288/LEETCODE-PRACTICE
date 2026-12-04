@@ -105,6 +105,7 @@ LeetCode: Practice Problems
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0015-3sum/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0217-contains-duplicate](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0217-contains-duplicate/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -138,6 +139,7 @@ LeetCode: Practice Problems
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0015-3sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0217-contains-duplicate/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
@@ -152,4 +154,8 @@ LeetCode: Practice Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0015-3sum](https://github.com/annie288/LEETCODE-PRACTICE/tree/main/0015-3sum/) | Medium |
 <!---LeetCode Topics End-->
